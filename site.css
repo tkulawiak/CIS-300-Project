@@ -159,6 +159,7 @@ nav a:hover {
 .featured-content {
     flex: 1;
     min-width: 0;
+    padding-bottom: 1em;
 }
 
 .featured-reviews {
@@ -232,9 +233,48 @@ nav a:hover {
     font-size: 2.5rem;
 }
 
+.resource-table {
+    border-collapse: collapse;
+    margin-top: 1em;
+}
+
+.resource-table th,
+.resource-table td {
+    border: 1px solid var(--blue-800);
+    padding: 0.5em;
+}
+
+.resource-table thead {
+    background-color: var(--blue-800);
+    color: white;
+    text-align: left;
+}
+
+.resource-table tbody tr:nth-child(odd) {
+    background-color: white;
+}
+
+.resource-table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
 .racing-review article,
-.fortress-review article {
+.fortress-review article,
+.resources-page article,
+.contact-page article {
     padding-top: 1em;
+}
+
+.contact-page label {
+    display: inline-block;
+    width: 7em;
+}
+
+.contact-page input,
+.contact-page textarea {
+    box-sizing: border-box;
+    width: 30em;
+    max-width: 100%;
 }
 
 .review-subtitle {
@@ -284,7 +324,7 @@ nav a:hover {
 
     .featured-content {
         box-sizing: border-box;
-        padding: 0 1em;
+        padding: 0 1em 1em;
     }
 
     .featured-grid {
